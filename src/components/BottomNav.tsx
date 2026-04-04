@@ -16,7 +16,7 @@ export function BottomNav() {
   ];
 
   return (
-    <div className="fixed bottom-0 left-0 w-full z-50 bg-white border-t border-slate-100 pb-safe shadow-[0_-5px_15px_rgba(0,0,0,0.02)]">
+    <div className="fixed bottom-0 left-0 w-full z-50 bg-white/95 dark:bg-slate-950/95 dark:border-slate-800 border-t border-slate-100 pb-safe shadow-[0_-5px_15px_rgba(0,0,0,0.08)] backdrop-blur-sm transition-colors duration-300">
       <div className="flex items-center justify-around h-[68px]">
         {links.map((link) => {
           const isActive = path === link.href;
@@ -26,7 +26,7 @@ export function BottomNav() {
               key={link.name}
               to={link.href}
               className={`flex flex-col items-center justify-center w-full h-full space-y-1 transition-all ${
-                isActive ? "text-primary" : "text-[#94A3B8] hover:text-[#475569]"
+                isActive ? "text-primary" : "text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white"
               }`}
             >
               <Icon size={24} strokeWidth={isActive ? 2.5 : 2} />
