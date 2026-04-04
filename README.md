@@ -34,43 +34,81 @@ It enables automated messaging, intelligent responses, and scalable integrations
 - Chatbot integration  
 - Personal automation workflows  
 
----
-
-## 🏗️ Architecture
-
-```
-
-┌──────────────────────────────┐
-│      SmartWhatsApp App       │
-│  (Automation + Messaging)    │
-└──────────────┬───────────────┘
-│
-WhatsApp API / Bot
-│
-┌───────────┴───────────┐
-│                       │
-Cloud Services        Local Scripts
-(API / DB / Auth)     (Automation Logic)
-
-```
-
----
-
-## 📂 Project Structure
-
-```
-
-.
-└── smartwhatsapp/
-├── src/              # Source code
-├── config/           # Configuration files
-├── scripts/          # Automation scripts
-├── README.md         # Project documentation
-└── package.json      # Dependencies
-
-````
-
----
+---📂 Project Structure (Step-by-Step)
+1. Root Folder
+smartwhatsapp/ → Main project directory containing all files
+2. Source Code (src/)
+Contains core application logic
+Includes:
+Message handling
+API integration
+Business logic
+3. Configuration (config/)
+Stores configuration files
+Examples:
+API keys setup
+Environment settings
+Database configs
+4. Scripts (scripts/)
+Automation-related scripts
+Used for:
+Scheduled messaging
+Background tasks
+Utility scripts
+5. Dependencies File
+package.json
+Contains:
+Project metadata
+Dependencies (libraries)
+Scripts (start, test, etc.)
+6. Documentation
+README.md
+Explains:
+Project overview
+Setup steps
+Usage instructions
+7. Environment File (Optional)
+.env
+Stores sensitive data:
+API keys
+Tokens
+Secrets
+🏗️ Architecture (Step-by-Step Flow)
+Step 1: User Input / Trigger
+User sends a message OR system triggers an event
+Example: incoming WhatsApp message or scheduled task
+Step 2: API / Bot Layer
+Connects to WhatsApp using:
+WhatsApp API / automation library
+Handles:
+Sending messages
+Receiving messages
+Step 3: Processing Layer (Core Logic)
+Inside src/
+Performs:
+Message parsing
+Decision making
+Response generation
+Step 4: Automation Layer
+Inside scripts/
+Handles:
+Scheduled messages
+Notifications
+Background jobs
+Step 5: Configuration Layer
+Reads settings from:
+config/
+.env
+Ensures secure and flexible setup
+Step 6: External Services (Optional)
+Cloud / APIs like:
+Database
+AI services
+Notification systems
+Step 7: Output / Response
+Final message is sent back to user via WhatsApp
+🔄 Simple Flow Summary
+User → WhatsApp API → Processing (src) → Automation → Response → User
 
 ## ⚙️ Setup & Installation
 
