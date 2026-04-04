@@ -33,13 +33,12 @@ SmartWhatsApp is a smart automation and messaging project designed to enhance Wh
 ## 📂 Project Structure
 
 ```
-
 smartwhatsapp/
-│── src/              # Source code
-│── config/           # Configuration files
-│── scripts/          # Automation scripts
-│── README.md         # Project documentation
-│── package.json      # Dependencies (if Node.js)
+├── src/              # Source code
+├── config/           # Configuration files
+├── scripts/          # Automation scripts
+├── README.md         # Project documentation
+├── package.json      # Dependencies (if Node.js)
 
 ````
 
